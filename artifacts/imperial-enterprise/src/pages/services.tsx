@@ -65,7 +65,7 @@ export default function Services() {
           overlayOpacity="medium"
         />
 
-        <section className="flex justify-center py-10">
+        <section className="flex flex-col items-center justify-center gap-6 py-10">
           <div
             data-tb-embedded-award
             data-tb-embedded-award-id="imperial-enterprise"
@@ -78,6 +78,18 @@ export default function Services() {
               IMPERIAL ENTERPRISE, TechBehemoths Awards 2026 finalist for LLM Integration
             </a>
           </div>
+          <a
+            href="https://techbehemoths.com/company/imperial-enterprise"
+            target="_blank"
+            rel="noopener"
+            data-techbehemoths-verification
+            className="transition-opacity hover:opacity-90"
+          >
+            <img
+              src="https://cdn.techbehemoths.com/public/static/validation/tb-verified-logo.svg"
+              alt="TechBehemoths Verification"
+            />
+          </a>
         </section>
 
         {/* PROBLEM STATEMENT SECTION */}
