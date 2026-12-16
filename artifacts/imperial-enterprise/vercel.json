@@ -3,10 +3,10 @@
     { "source": "/((?!assets|favicon|robots|sitemap).*)", "destination": "/index.html" }
   ],
   "redirects": [
-    { "source": "/web-hosting/index", "destination": "/hosting", "statusCode": 301 },
-    { "source": "/web-hosting/:path*", "destination": "/hosting", "statusCode": 301 },
-    { "source": "/cloudhosting", "destination": "/hosting", "statusCode": 301 },
-    { "source": "/domain-registration/:path*", "destination": "/domains", "statusCode": 301 },
+    { "source": "/web-hosting/index", "destination": "/services", "statusCode": 301 },
+    { "source": "/web-hosting/:path*", "destination": "/services", "statusCode": 301 },
+    { "source": "/cloudhosting", "destination": "/services", "statusCode": 301 },
+    { "source": "/domain-registration/:path*", "destination": "/services", "statusCode": 301 },
     { "source": "/digital-certificate", "destination": "/services", "statusCode": 301 },
     { "source": "/business-email", "destination": "/services", "statusCode": 301 },
     { "source": "/titan-business-email-hosting", "destination": "/services", "statusCode": 301 },

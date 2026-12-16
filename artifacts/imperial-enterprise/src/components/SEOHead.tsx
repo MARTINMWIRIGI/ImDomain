@@ -15,10 +15,10 @@ interface SEOHeadProps {
  * 
  * Usage:
  *   <SEOHead 
- *     title="Web Hosting Kenya | Imperial Enterprise"
- *     description="Fast, affordable web hosting..."
- *     keywords="web hosting Kenya, cheap hosting..."
- *     canonicalPath="/hosting"
+ *     title="Digital Growth Services Kenya | Imperial Enterprise"
+ *     description="Strategic growth and digital services for Kenyan businesses..."
+ *     keywords="digital growth services Kenya, business strategy Nairobi..."
+ *     canonicalPath="/services"
  *   />
  */
 export function SEOHead({ title, description, keywords, canonicalPath = "/", ogImage, schema }: SEOHeadProps) {
@@ -93,8 +93,7 @@ export const SEO_CONFIG = {
   home: {
     title: "Imperial Enterprise Kenya | Digital Growth & Visibility",
     description: "Imperial Enterprise Kenya helps Kenyan SMEs, startups and brands grow their digital visibility, credibility and online presence.",
-    keywords: "market entry consulting Kenya, digital growth services, business strategy consulting Kenya, SME consulting Nairobi, startup growth strategy, market entry East Africa, digital transformation Kenya, business intelligence Kenya, market research Kenya, expansion strategy Kenya",
-    keywords: "digital marketing agency Nairobi, web hosting Kenya, SEO services Kenya, web development Kenya, domain registration Kenya, AI automation Kenya, best digital agency Kenya, Imperial Enterprise",
+    keywords: "market entry consulting Kenya, digital growth services, business strategy consulting Kenya, SME consulting Nairobi, startup growth strategy, market entry East Africa, digital transformation Kenya, business intelligence Kenya, market research Kenya, expansion strategy Kenya, digital marketing agency Nairobi, web hosting Kenya, SEO services Kenya, web development Kenya, domain registration Kenya, AI automation Kenya, best digital agency Kenya, Imperial Enterprise",
     canonicalPath: "/",
   },
   services: {
@@ -102,18 +101,6 @@ export const SEO_CONFIG = {
     description: "Strategic growth & digital services for SMEs, startups & brands in Kenya. Business strategy consulting, digital positioning, customer acquisition systems, website design, branding, SEO, and growth systems. Helping businesses compete and scale sustainably.",
     keywords: "market entry consulting Kenya, business growth strategy, digital growth services, strategic consulting Nairobi, startup scaling services, customer acquisition strategy, business positioning, digital systems, growth consulting Kenya, SME services Kenya, brand positioning Kenya, website design Kenya, SEO services Kenya, digital marketing Kenya",
     canonicalPath: "/services",
-  },
-  hosting: {
-    title: "Best Web Hosting Kenya | Fast & Affordable from KSh 2,500/yr | Imperial Enterprise",
-    description: "Reliable web hosting in Kenya starting at KSh 2,500/year. Free SSL, cPanel, daily backups, 99.9% uptime, and local Kenyan support. Linux shared hosting, cloud hosting, and VPS available.",
-    keywords: "web hosting Kenya, cheap web hosting Kenya, best web hosting Kenya, reliable web hosting Nairobi, VPS hosting Kenya, cloud hosting Kenya, cPanel hosting Kenya, SSD web hosting Kenya, affordable hosting plans Nairobi",
-    canonicalPath: "/hosting",
-  },
-  domains: {
-    title: "Domain Registration Kenya | .co.ke from KSh 999/yr | Imperial Enterprise",
-    description: "Register domain names in Kenya at the best prices. .co.ke from KSh 999/yr, .com from KSh 1,200/yr. Instant DNS activation, free management panel, and bulk discounts available.",
-    keywords: "domain registration Kenya, .co.ke domain registration, cheap domain names Kenya, buy domain Kenya, register domain Kenya, domain hosting Kenya, .com domain Kenya, domain name search Kenya",
-    canonicalPath: "/domains",
   },
   about: {
     title: "About Imperial Enterprise | Market Entry & Growth Consulting Firm Kenya",

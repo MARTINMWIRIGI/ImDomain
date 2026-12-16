@@ -71,8 +71,8 @@ export function Footer() {
           <div>
             <h4 className="font-bold text-lg mb-6 tracking-wide">Hosting & Domains</h4>
             <ul className="space-y-3">
-              <li><Link href="/hosting" className="text-gray-400 hover:text-primary transition-colors text-sm">Web Hosting</Link></li>
-              <li><Link href="/domains" className="text-gray-400 hover:text-primary transition-colors text-sm">Domain Names</Link></li>
+              <li><Link href="/services" className="text-gray-400 hover:text-primary transition-colors text-sm">Web Hosting</Link></li>
+              <li><Link href="/services" className="text-gray-400 hover:text-primary transition-colors text-sm">Domain Names</Link></li>
               <li>
                 <a href={`${BASE}/buy-domain-kenya`} target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-primary transition-colors text-sm">
                   .co.ke Domains

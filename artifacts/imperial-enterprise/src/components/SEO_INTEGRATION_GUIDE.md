@@ -40,24 +40,6 @@ import { SEOHead, SEO_CONFIG } from "@/components/SEOHead";
       <SEOHead {...SEO_CONFIG.services} />
 
 
-## hosting.tsx
-## -----------
-## FIRST: Add a default export function wrapper. Currently hosting.tsx
-## doesn't show an export function. Find the return statement and add:
-import { SEOHead, SEO_CONFIG } from "@/components/SEOHead";
-
-## ADD right after the return (:
-      <SEOHead {...SEO_CONFIG.hosting} />
-
-
-## domains.tsx
-## -----------
-import { SEOHead, SEO_CONFIG } from "@/components/SEOHead";
-
-## ADD right after the return (:
-      <SEOHead {...SEO_CONFIG.domains} />
-
-
 ## about.tsx
 ## ---------
 import { SEOHead, SEO_CONFIG } from "@/components/SEOHead";
