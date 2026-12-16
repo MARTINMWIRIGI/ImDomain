@@ -161,6 +161,18 @@ export function Footer() {
 
         {/* Bottom copyright */}
         <div className="pt-8 border-t border-white/10 flex flex-col items-center gap-2 text-center">
+          <a
+            href="https://techbehemoths.com/company/imperial-enterprise"
+            target="_blank"
+            rel="noopener"
+            data-techbehemoths-verification
+            className="mb-4 transition-opacity hover:opacity-90"
+          >
+            <img
+              src="https://cdn.techbehemoths.com/public/static/validation/tb-verified-logo.svg"
+              alt="TechBehemoths Verification"
+            />
+          </a>
           <p className="text-gray-400 text-sm">
             &copy; 2026 All Rights Reserved
           </p>
