@@ -23,6 +23,12 @@ export function Navbar() {
     return () => window.removeEventListener("scroll", fn);
   }, []);
 
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }, [location]);
+
+  const scrollToTop = () => window.scrollTo({ top: 0, behavior: "smooth" });
+
   return (
     <>
       <header className={`fixed top-0 w-full z-50 transition-all duration-300 ${
@@ -46,7 +52,7 @@ export function Navbar() {
         </div>
 
         <div className="container mx-auto px-6 flex items-center justify-between py-3 md:py-4">
-          <Link href="/" className="flex items-center shrink-0">
+          <Link href="/" onClick={scrollToTop} className="flex items-center shrink-0">
             <img src={logoImg} alt="Imperial Enterprise" className="h-10 md:h-12 w-auto object-contain" />
           </Link>
           <nav className="hidden lg:flex items-center gap-1">
@@ -58,6 +64,7 @@ export function Navbar() {
                 </a>
               ) : (
                 <Link key={link.name} href={link.href}
+                  onClick={scrollToTop}
                   className={`px-4 py-2 text-sm font-semibold rounded-lg transition-colors hover:bg-primary/10 hover:text-primary ${location === link.href ? "text-primary bg-primary/10" : "text-secondary"}`}>
                   <Globe size={13} className="shrink-0" />
                   {link.name}
@@ -71,7 +78,7 @@ export function Navbar() {
               className="flex items-center gap-2 bg-[#25D366] text-white px-4 py-2 rounded-lg text-sm font-bold hover:bg-[#1EBE5C] transition-all hover:-translate-y-0.5 shadow-sm">
               <MessageCircle size={15} /> WhatsApp
             </a>
-            <Link href="/contact" data-testid="link-nav-get-started"
+            <Link href="/contact" onClick={scrollToTop} data-testid="link-nav-get-started"
               className="bg-primary text-white px-6 py-2.5 rounded-lg text-sm font-bold uppercase tracking-wide hover:bg-blue-700 transition-all hover:-translate-y-0.5 shadow-md shadow-primary/30">
               Get Started
             </Link>
@@ -108,7 +115,10 @@ export function Navbar() {
                   </a>
                 ) : (
                   <Link key={link.name} href={link.href}
-                    onClick={() => setIsMobileMenuOpen(false)}
+                    onClick={() => {
+                      scrollToTop();
+                      setIsMobileMenuOpen(false);
+                    }}
                     className={`text-lg font-bold px-4 py-3 rounded-xl transition-colors ${location === link.href ? "text-primary bg-primary/10" : "text-secondary hover:bg-gray-50"}`}>
                     {link.name}
                   </Link>
@@ -139,7 +149,10 @@ export function Navbar() {
               </div>
             </div>
             <div className="p-5 border-t border-gray-100">
-              <Link href="/contact" onClick={() => setIsMobileMenuOpen(false)}
+              <Link href="/contact" onClick={() => {
+                scrollToTop();
+                setIsMobileMenuOpen(false);
+              }}
                 className="block text-center w-full bg-primary text-white py-4 rounded-xl font-bold uppercase tracking-wide hover:bg-blue-700 transition-colors shadow-lg">
                 Book a Free Strategy Call
               </Link>

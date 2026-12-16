@@ -357,17 +357,15 @@ export default function Home() {
                   SEE THE RESULTS<br className="hidden md:block" /> WE DELIVER
                 </h2>
                 <p className="text-xl text-gray-300 mb-10 leading-relaxed">
-                  Browse our portfolio of completed and ongoing projects — websites, brands, and digital campaigns engineered for real results in the Kenyan market.
+                  Let’s discuss your goals and build a strategy to help your business grow and achieve measurable results.
                 </p>
-                <a
-                  href="https://portfolio.imperialenterprise.co.ke"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <Link
+                  href="/contact"
                   className="inline-flex items-center gap-2 bg-primary text-white px-10 py-5 rounded-sm font-bold uppercase tracking-widest hover:bg-blue-700 transition-all hover:scale-105 shadow-2xl shadow-primary/30"
                 >
-                  View Our Portfolio
+                  Book a Strategy Call
                   <ArrowRight size={20} />
-                </a>
+                </Link>
               </div>
               <div className="shrink-0 grid grid-cols-2 gap-4 w-full lg:w-auto lg:min-w-[320px]">
                 {[
