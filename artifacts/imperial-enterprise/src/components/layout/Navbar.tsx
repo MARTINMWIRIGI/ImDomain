@@ -9,9 +9,6 @@ const navLinks = [
   { name: "Home",      href: "/",          external: false },
   { name: "About",     href: "/about",     external: false },
   { name: "Services",  href: "/services",  external: false },
-  
-  { name: "Portfolio", href: "https://portfolio.imperialenterprise.co.ke", external: true },
-
   { name: "Contact",   href: "/contact",   external: false },
 ];
 
@@ -63,13 +60,6 @@ export function Navbar() {
                 <Link key={link.name} href={link.href}
                   className={`px-4 py-2 text-sm font-semibold rounded-lg transition-colors hover:bg-primary/10 hover:text-primary ${location === link.href ? "text-primary bg-primary/10" : "text-secondary"}`}>
                   <Globe size={13} className="shrink-0" />
-                  {link.name}
-                </a>
-              ) : (
-                <Link key={link.name} href={link.href}
-                  className={`px-4 py-2 text-sm font-semibold rounded-lg transition-colors hover:bg-primary/10 hover:text-primary ${
-                    location === link.href ? "text-primary bg-primary/10" : "text-secondary"
-                  }`}>
                   {link.name}
                 </Link>
               )
