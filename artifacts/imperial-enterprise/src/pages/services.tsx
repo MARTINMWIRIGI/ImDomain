@@ -2,22 +2,12 @@ import { SEOHead, SEO_CONFIG } from "@/components/SEOHead";
 import { Hero } from "@/components/Hero";
 import { motion } from "framer-motion";
 import { Link } from "wouter";
-import { useEffect } from "react";
 import { 
   ArrowRight, CheckCircle2, Zap, TrendingUp, AlertCircle, 
   BarChart3, Target, Users, Briefcase, Layers
 } from "lucide-react";
 
 export default function Services() {
-  useEffect(() => {
-    const script = document.createElement("script");
-    script.src = "https://techbehemoths.com/scripts/embedded/awards.js";
-    script.async = true;
-    document.body.appendChild(script);
-
-    return () => script.remove();
-  }, []);
-
   const servicesSchema = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
@@ -64,21 +54,6 @@ export default function Services() {
           }}
           overlayOpacity="medium"
         />
-
-        <section className="flex justify-center py-10">
-          <div
-            data-tb-embedded-award
-            data-tb-embedded-award-id="imperial-enterprise"
-            data-tb-embedded-award-edition="2026"
-            data-tb-embedded-award-style="badge-square"
-            data-tb-embedded-award-theme="dark"
-            data-tb-embedded-award-service="llm-integration"
-          >
-            <a href="https://techbehemoths.com/awards-2026/certificates/01a27b28-00f4-70d7-a61e-c0cb49cfb795">
-              IMPERIAL ENTERPRISE, TechBehemoths Awards 2026 finalist for LLM Integration
-            </a>
-          </div>
-        </section>
 
         {/* PROBLEM STATEMENT SECTION */}
         <section className="py-20 md:py-28 bg-gray-50">
