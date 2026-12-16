@@ -1,5 +1,5 @@
 import { Link, useLocation } from "wouter";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { Menu, X, MessageCircle, Phone, Mail, Linkedin, Globe } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
@@ -16,11 +16,29 @@ export function Navbar() {
   const [location] = useLocation();
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [isDesktopHeaderVisible, setIsDesktopHeaderVisible] = useState(true);
+  const previousScrollY = useRef(0);
 
   useEffect(() => {
-    const fn = () => setIsScrolled(window.scrollY > 20);
-    window.addEventListener("scroll", fn);
-    return () => window.removeEventListener("scroll", fn);
+    const handleScroll = () => {
+      const currentScrollY = window.scrollY;
+      setIsScrolled(currentScrollY > 20);
+
+      if (window.innerWidth >= 1024) {
+        if (currentScrollY <= 80 || currentScrollY < previousScrollY.current) {
+          setIsDesktopHeaderVisible(true);
+        } else if (currentScrollY > previousScrollY.current) {
+          setIsDesktopHeaderVisible(false);
+        }
+      } else {
+        setIsDesktopHeaderVisible(true);
+      }
+
+      previousScrollY.current = currentScrollY;
+    };
+
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
   useEffect(() => {
@@ -32,6 +50,8 @@ export function Navbar() {
   return (
     <>
       <header className={`fixed top-0 w-full z-50 transition-all duration-300 ${
+        isDesktopHeaderVisible ? "" : "lg:-translate-y-full"
+      } ${
         isScrolled ? "bg-white/97 backdrop-blur-lg border-b border-gray-100 shadow-md py-0" : "bg-white py-0"
       }`}>
         <div className="bg-secondary text-white hidden lg:block">

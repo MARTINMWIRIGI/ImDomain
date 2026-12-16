@@ -36,7 +36,7 @@ export function Hero({
 
   return (
     <div
-      className={`relative w-full h-screen md:h-[80vh] lg:h-[85vh] bg-cover bg-center flex items-center justify-center ${
+      className={`relative w-full h-[600px] bg-cover bg-center flex items-center justify-center ${
         useParallax ? "hero-parallax" : ""
       }`}
       style={{
