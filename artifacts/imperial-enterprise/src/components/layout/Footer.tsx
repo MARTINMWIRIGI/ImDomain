@@ -62,6 +62,10 @@ export function Footer() {
             <ul className="space-y-3">
               <li><Link href="/" className="text-gray-400 hover:text-primary transition-colors text-sm">Home</Link></li>
               <li><Link href="/services" className="text-gray-400 hover:text-primary transition-colors text-sm">Services</Link></li>
+              <li><Link href="/portfolio" className="text-gray-400 hover:text-primary transition-colors text-sm">Our Work</Link></li>
+              <li><Link href="/industries" className="text-gray-400 hover:text-primary transition-colors text-sm">Industries</Link></li>
+              <li><Link href="/insights" className="text-gray-400 hover:text-primary transition-colors text-sm">Insights</Link></li>
+              <li><Link href="/free-tools" className="text-gray-400 hover:text-primary transition-colors text-sm">Free Business Tools</Link></li>
               <li><Link href="/about" className="text-gray-400 hover:text-primary transition-colors text-sm">About Us</Link></li>
  
               <li><Link href="/contact" className="text-gray-400 hover:text-primary transition-colors text-sm">Contact</Link></li>

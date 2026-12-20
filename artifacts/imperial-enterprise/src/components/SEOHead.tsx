@@ -61,6 +61,7 @@ export function SEOHead({ title, description, keywords, canonicalPath = "/", ogI
     setMeta("og:url", fullUrl, true);
     setMeta("og:type", "website", true);
     setMeta("og:locale", "en_KE", true);
+    setMeta("og:site_name", "Imperial Enterprise Kenya", true);
     if (ogImage) setMeta("og:image", ogImage, true);
 
     // Twitter Card
@@ -72,10 +73,11 @@ export function SEOHead({ title, description, keywords, canonicalPath = "/", ogI
 
     // Add schema markup
     if (schema) {
-      let scriptEl = document.querySelector('script[type="application/ld+json"]') as HTMLScriptElement | null;
+      let scriptEl = document.querySelector('script#imperial-page-schema[type="application/ld+json"]') as HTMLScriptElement | null;
       if (!scriptEl) {
         scriptEl = document.createElement("script");
         scriptEl.type = "application/ld+json";
+        scriptEl.id = "imperial-page-schema";
         document.head.appendChild(scriptEl);
       }
       scriptEl.textContent = JSON.stringify(schema);
