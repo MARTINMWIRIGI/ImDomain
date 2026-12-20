@@ -15,9 +15,9 @@ function check(id:string,title:string,description:string,ok:boolean):Check {
 export default async function handler(req:any,res:any) {
   res.setHeader("Cache-Control","no-store");
   if(req.method!=="POST"){res.setHeader("Allow","POST");return res.status(405).json({error:"Method not allowed"});}
-  const raw=typeof req.body==="string"?JSON.parse(req.body||"{}"):req.body||{};
   let target:URL;
   try {
+    const raw=typeof req.body==="string"?JSON.parse(req.body||"{}"):req.body||{};
     target=new URL(String(raw.url||""));
     if(!["http:","https:"].includes(target.protocol)||!target.hostname.includes(".")||blockedHost(target.hostname)||target.username||target.password) throw new Error();
   } catch { return res.status(400).json({error:"Enter a valid public HTTP or HTTPS website URL."}); }
