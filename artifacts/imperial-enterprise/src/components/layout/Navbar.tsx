@@ -9,6 +9,8 @@ const navLinks = [
   { name: "Home",      href: "/",          external: false },
   { name: "About",     href: "/about",     external: false },
   { name: "Services",  href: "/services",  external: false },
+  { name: "Insights",  href: "/insights",  external: false },
+  { name: "Free Tools", href: "/free-tools", external: false },
   { name: "Contact",   href: "/contact",   external: false },
 ];
 
