@@ -30,7 +30,7 @@ export default function FreeTools(){
  const runAudit=async()=>{
   setError("");setResult(null);
   let target:URL;
-  try{target=new URL(url.trim().match(/^https?:\\/\\//i)?url.trim():"https://"+url.trim());if(!["http:","https:"].includes(target.protocol)||!target.hostname.includes("."))throw new Error();}
+  try{target=new URL((url.trim().startsWith("https://")||url.trim().startsWith("http://"))?url.trim():"https://"+url.trim());if(!["http:","https:"].includes(target.protocol)||!target.hostname.includes("."))throw new Error();}
   catch{setError("Enter a valid public website address, such as https://example.com.");return;}
   setLoading(true);
   try{
