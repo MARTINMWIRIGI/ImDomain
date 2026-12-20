@@ -10,6 +10,8 @@ import Services from "@/pages/services";
 import About from "@/pages/about";
 import Portfolio from "@/pages/portfolio";
 import Contact from "@/pages/contact";
+import Insights from "@/pages/insights";
+import FreeTools from "@/pages/free-tools";
 
 
 const queryClient = new QueryClient();
@@ -23,6 +25,8 @@ function Router() {
         <Route path="/about" component={About} />
         <Route path="/portfolio" component={Portfolio} />
         <Route path="/contact" component={Contact} />
+        <Route path="/insights" component={Insights} />
+        <Route path="/free-tools" component={FreeTools} />
         <Route component={NotFound} />
       </Switch>
     </Layout>
