@@ -1,6 +1,6 @@
 import { Link, useLocation } from "wouter";
 import { useState, useEffect, useRef } from "react";
-import { Menu, X, MessageCircle, Phone, Mail, Linkedin, Globe } from "lucide-react";
+import { Menu, X, MessageCircle, Phone, Mail, Linkedin, Globe, GraduationCap } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const logoImg = "/logo-transparent.png";
@@ -13,6 +13,7 @@ const navLinks = [
   { name: "Our Work",   href: "/portfolio", external: false },
   { name: "Insights",  href: "/insights",  external: false },
   { name: "Free Tools", href: "/free-tools", external: false },
+  { name: "Academy", href: "https://academy.imperialenterprise.co.ke", external: true },
   { name: "Contact",   href: "/contact",   external: false },
 ];
 
@@ -133,9 +134,8 @@ export function Navbar() {
                   <a key={link.name} href={link.href} target="_blank" rel="noopener noreferrer"
                     onClick={() => setIsMobileMenuOpen(false)}
                     className="flex items-center gap-2 text-lg font-bold px-4 py-3 rounded-xl text-secondary hover:bg-gray-50 transition-colors">
-                    <Globe size={18} className="text-primary shrink-0" />{link.name}
-                    <Globe size={18} className="text-primary shrink-0" />
-                    {link.name}
+                    <GraduationCap size={18} className="text-primary shrink-0" />{link.name}
+                    <span className="ml-auto text-xs font-bold text-primary">LEARN</span>
                   </a>
                 ) : (
                   <Link key={link.name} href={link.href}
