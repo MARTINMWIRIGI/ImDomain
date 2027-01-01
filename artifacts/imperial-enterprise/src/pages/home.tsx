@@ -313,6 +313,35 @@ export default function Home() {
           </div>
         </section>
 
+        {/* IMPERIAL ENTERPRISE ACADEMY FEATURE */}
+        <section className="py-16 md:py-20 bg-secondary text-white relative overflow-hidden">
+          <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(37,99,235,0.28),transparent_45%)] pointer-events-none" />
+          <div className="container mx-auto px-6 max-w-6xl relative z-10">
+            <div className="grid lg:grid-cols-[1.2fr_0.8fr] gap-10 items-center">
+              <div>
+                <span className="inline-flex items-center gap-2 bg-primary/20 text-blue-200 px-4 py-2 rounded-full text-xs font-black uppercase tracking-widest mb-5">The learning division of Imperial Enterprise Kenya</span>
+                <h2 className="text-3xl md:text-5xl font-black leading-tight">Learn the digital skills shaping tomorrow.</h2>
+                <p className="text-blue-100 text-lg leading-relaxed mt-5 max-w-2xl">Discover practical self-paced online courses in AI, ChatGPT, digital marketing, website building and prompt engineering at Imperial Enterprise Academy.</p>
+                <div className="flex flex-col sm:flex-row gap-3 mt-8">
+                  <a href="https://academy.imperialenterprise.co.ke/programmes" className="inline-flex items-center justify-center gap-2 bg-primary text-white px-7 py-4 rounded-xl font-bold hover:bg-blue-700 transition-colors">Explore Academy courses <ArrowRight size={18}/></a>
+                  <a href="https://academy.imperialenterprise.co.ke" className="inline-flex items-center justify-center gap-2 border border-white/30 text-white px-7 py-4 rounded-xl font-bold hover:bg-white/10 transition-colors">Visit the Academy</a>
+                </div>
+              </div>
+              <div className="grid grid-cols-2 gap-3">
+                {[
+                  { title: "Artificial Intelligence", detail: "Practical AI skills" },
+                  { title: "ChatGPT", detail: "Everyday and business use" },
+                  { title: "Digital Marketing", detail: "Modern marketing skills" },
+                  { title: "Website Building", detail: "From idea to launch" },
+                ].map((item) => <div key={item.title} className="rounded-2xl border border-white/10 bg-white/10 p-5 backdrop-blur-sm">
+                  <p className="font-black text-white">{item.title}</p>
+                  <p className="text-sm text-blue-200 mt-2">{item.detail}</p>
+                </div>)}
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* 7) FINAL CTA SECTION */}
         <section className="py-20 md:py-28 bg-gradient-to-br from-primary/10 via-secondary/5 to-transparent overflow-hidden">
           <div className="absolute inset-0 pointer-events-none">
