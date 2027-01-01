@@ -1,6 +1,6 @@
 import { SEOHead } from "@/components/SEOHead";
 import { Link } from "wouter";
-import { ArrowRight, BookOpen, BrainCircuit, BriefcaseBusiness, CheckCircle2, Globe, Laptop, Sparkles } from "lucide-react";
+import { ArrowRight, BookOpen, BrainCircuit, Briefcase, CheckCircle2, Globe, Laptop, Sparkles } from "lucide-react";
 
 const courses = [
   { title: "AI for Entrepreneurs and SMEs", description: "Explore practical ways to apply AI in small businesses, operations and decision-making." },
@@ -31,7 +31,7 @@ export default function Academy() {
         "description": "An online learning division of Imperial Enterprise Kenya offering practical self-paced courses in AI and digital skills."
       }}
     />
-    <main className="bg-white">
+    <div className="bg-white">
       <section className="bg-secondary text-white py-20 md:py-28">
         <div className="container mx-auto px-6 max-w-6xl">
           <p className="text-primary text-xs font-black uppercase tracking-[0.2em] mb-5">A learning division of Imperial Enterprise Kenya</p>
@@ -55,7 +55,7 @@ export default function Academy() {
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
             {courses.map((course, index) => <article key={course.title} className="border border-gray-200 rounded-2xl p-6 hover:border-primary/50 hover:shadow-lg transition-all">
               <div className="w-11 h-11 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-5">
-                {index === 0 ? <BriefcaseBusiness size={22}/> : index === 1 ? <Sparkles size={22}/> : index === 2 ? <BrainCircuit size={22}/> : index === 3 ? <Globe size={22}/> : index === 4 ? <Laptop size={22}/> : <BookOpen size={22}/>}
+                {index === 0 ? <Briefcase size={22}/> : index === 1 ? <Sparkles size={22}/> : index === 2 ? <BrainCircuit size={22}/> : index === 3 ? <Globe size={22}/> : index === 4 ? <Laptop size={22}/> : <BookOpen size={22}/>}
               </div>
               <h3 className="text-lg font-black text-secondary leading-snug">{course.title}</h3>
               <p className="text-sm text-gray-600 mt-3 leading-relaxed">{course.description}</p>
@@ -91,6 +91,6 @@ export default function Academy() {
           <a href={academyUrl} className="inline-flex items-center gap-2 bg-primary text-white px-8 py-4 rounded-xl font-bold mt-8 hover:bg-blue-700 transition-colors">Go to academy.imperialenterprise.co.ke <ArrowRight size={18}/></a>
         </div>
       </section>
-    </main>
+    </div>
   </>;
 }
