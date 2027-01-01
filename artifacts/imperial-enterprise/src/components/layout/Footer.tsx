@@ -7,7 +7,7 @@ export function Footer() {
   return (
     <footer className="bg-secondary text-white pt-24 pb-12 border-t-4 border-primary">
       <div className="container mx-auto px-6">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-10 mb-16">
           <div className="lg:col-span-2 space-y-6">
             <Link href="/" className="inline-block">
               <img
@@ -17,7 +17,7 @@ export function Footer() {
               />
             </Link>
             <p className="text-gray-400 text-sm leading-relaxed max-w-sm">
-              Dominating the Digital Space — One Brand at a Time. We help Kenyan businesses outpace their competition with world-class digital strategies, web hosting, and domain solutions.
+              Technology · Digital Growth · Innovation. We help businesses strengthen their digital presence and operations through software solutions, websites, SEO, digital transformation and practical technology.
             </p>
             {/* Connected social & contact icons only */}
             <div className="flex gap-3 flex-wrap">
@@ -70,6 +70,17 @@ export function Footer() {
  
               <li><Link href="/contact" className="text-gray-400 hover:text-primary transition-colors text-sm">Contact</Link></li>
             </ul>
+          </div>
+
+          <div>
+            <h4 className="font-bold text-lg mb-6 tracking-wide">Academy & Learning</h4>
+            <p className="text-gray-400 text-sm leading-relaxed mb-4">Build practical AI and digital skills with Imperial Enterprise Academy.</p>
+            <ul className="space-y-3">
+              <li><a href="https://academy.imperialenterprise.co.ke/" className="text-gray-400 hover:text-primary transition-colors text-sm">Imperial Enterprise Academy</a></li>
+              <li><a href="https://academy.imperialenterprise.co.ke/programmes" className="text-gray-400 hover:text-primary transition-colors text-sm">Explore all programmes</a></li>
+              <li><Link href="/academy" className="text-gray-400 hover:text-primary transition-colors text-sm">Academy overview</Link></li>
+            </ul>
+            <a href="https://academy.imperialenterprise.co.ke/programmes" className="inline-flex items-center justify-center mt-5 bg-primary text-white px-4 py-3 rounded-lg text-sm font-bold hover:bg-blue-700 transition-colors">Explore courses</a>
           </div>
 
           <div>
@@ -169,7 +180,7 @@ export function Footer() {
             &copy; 2026 All Rights Reserved
           </p>
           <p className="text-gray-500 text-xs font-bold uppercase tracking-widest whitespace-nowrap">
-            IMPERIAL ENTERPRISE &mdash; POWERING WEBSITES
+            IMPERIAL ENTERPRISE KENYA &mdash; TECHNOLOGY · DIGITAL GROWTH · INNOVATION
           </p>
         </div>
       </div>

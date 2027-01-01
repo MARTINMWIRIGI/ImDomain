@@ -93,33 +93,33 @@ export function SEOHead({ title, description, keywords, canonicalPath = "/", ogI
 // ==============================================
 export const SEO_CONFIG = {
   home: {
-    title: "Imperial Enterprise Kenya | Digital Growth & Visibility",
-    description: "Imperial Enterprise Kenya helps Kenyan SMEs, startups and brands grow their digital visibility, credibility and online presence.",
-    keywords: "market entry consulting Kenya, digital growth services, business strategy consulting Kenya, SME consulting Nairobi, startup growth strategy, market entry East Africa, digital transformation Kenya, business intelligence Kenya, market research Kenya, expansion strategy Kenya, digital marketing agency Nairobi, web hosting Kenya, SEO services Kenya, web development Kenya, domain registration Kenya, AI automation Kenya, best digital agency Kenya, Imperial Enterprise",
+    title: "Imperial Enterprise Kenya | Technology, Digital Growth & Innovation",
+    description: "Imperial Enterprise Kenya helps SMEs, startups and brands grow through technology, digital transformation, software solutions, websites, SEO and online visibility.",
+    keywords: "Imperial Enterprise Kenya, technology solutions Kenya, digital transformation Kenya, software development Kenya, digital growth Kenya, SEO services Kenya, website development Kenya, web design Nairobi, Google visibility Kenya, business automation Kenya, ecommerce development Kenya",
     canonicalPath: "/",
   },
   services: {
-    title: "Market Entry Consulting & Digital Growth Services Kenya | Imperial Enterprise",
-    description: "Strategic growth & digital services for SMEs, startups & brands in Kenya. Business strategy consulting, digital positioning, customer acquisition systems, website design, branding, SEO, and growth systems. Helping businesses compete and scale sustainably.",
-    keywords: "market entry consulting Kenya, business growth strategy, digital growth services, strategic consulting Nairobi, startup scaling services, customer acquisition strategy, business positioning, digital systems, growth consulting Kenya, SME services Kenya, brand positioning Kenya, website design Kenya, SEO services Kenya, digital marketing Kenya",
+    title: "Technology & Digital Growth Services Kenya | Imperial Enterprise",
+    description: "Explore Imperial Enterprise technology and digital growth services for Kenyan businesses, including website development, SEO, online visibility, digital transformation and practical business systems.",
+    keywords: "technology services Kenya, digital transformation Kenya, website development Kenya, SEO services Kenya, digital marketing Kenya, online visibility Nairobi, business automation Kenya, software solutions Kenya, SME digital growth",
     canonicalPath: "/services",
   },
   about: {
-    title: "About Imperial Enterprise | Market Entry & Growth Consulting Firm Kenya",
-    description: "Imperial Enterprise is Kenya's leading market entry and digital growth consulting firm. Helping SMEs, startups & brands in Kenya and East Africa grow online, enter new markets, and build structured growth systems. Learn about our team, expertise, and proven consulting approach.",
-    keywords: "Imperial Enterprise about, market entry consulting firm Kenya, growth consulting company Nairobi, business consulting Kenya, digital strategy firm, East African market expertise, business consultants Kenya, consulting services Nairobi",
+    title: "About Imperial Enterprise Kenya | Technology & Digital Growth",
+    description: "Learn about Imperial Enterprise Kenya, a technology and digital growth business helping SMEs, startups and brands with digital transformation, software solutions and online visibility.",
+    keywords: "Imperial Enterprise Kenya about, technology company Kenya, digital growth company Nairobi, digital transformation Kenya, software solutions Kenya, online visibility services",
     canonicalPath: "/about",
   },
   portfolio: {
-    title: "Case Studies & Portfolio | Market Entry & Growth Consulting Success Stories | Imperial Enterprise",
-    description: "See how Imperial Enterprise helped Kenyan SMEs and startups achieve market entry success, build digital presence, and scale sustainably. Browse case studies and success stories across market research, digital growth, and business strategy.",
-    keywords: "case studies Kenya, market entry success stories, consulting portfolio, business growth case studies, digital transformation Kenya, client results, success stories SME Kenya",
+    title: "Digital Projects & Case Studies | Imperial Enterprise Kenya",
+    description: "Explore selected digital projects and work from Imperial Enterprise Kenya across website development, SEO, online visibility and business technology.",
+    keywords: "Imperial Enterprise portfolio, website development projects Kenya, SEO case studies Kenya, digital transformation projects, business technology solutions Kenya",
     canonicalPath: "/portfolio",
   },
   contact: {
-    title: "Contact Imperial Enterprise | Book Your Free Market Entry Strategy Call | Kenya",
-    description: "Ready to grow your business? Contact Imperial Enterprise for a free market entry strategy consultation. Serving Kenya and East Africa. Book your strategy call today.",
-    keywords: "contact Imperial Enterprise, book strategy call Kenya, market entry consultation, business strategy call, consulting appointment Kenya, free consultation",
+    title: "Contact Imperial Enterprise Kenya | Start a Digital Project",
+    description: "Contact Imperial Enterprise Kenya to discuss website development, SEO, digital transformation, software solutions and digital growth for your business.",
+    keywords: "contact Imperial Enterprise Kenya, website developer Nairobi, SEO services Kenya, digital transformation consultation, software solutions Kenya",
     canonicalPath: "/contact",
   },
 } as const;
