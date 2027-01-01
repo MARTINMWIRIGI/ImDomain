@@ -43,9 +43,21 @@ export default defineConfig({
   root: path.resolve(__dirname),
 
   build: {
-    // ✅ Vercel expects plain dist folder
+    // Vercel expects a plain dist folder. Split shared libraries and route chunks
+    // so visitors do not download every page's code on the initial visit.
     outDir: path.resolve(__dirname, "dist"),
     emptyOutDir: true,
+    rollupOptions: {
+      output: {
+        manualChunks(id) {
+          if (!id.includes("node_modules")) return;
+          if (id.includes("framer-motion") || id.includes("motion-dom") || id.includes("motion-utils")) return "vendor-motion";
+          if (id.includes("recharts") || id.includes("d3-")) return "vendor-charts";
+          if (id.includes("lucide-react")) return "vendor-icons";
+          if (id.includes("react-dom") || id.includes("/react/") || id.includes("scheduler")) return "vendor-react";
+        },
+      },
+    },
   },
 
   // ✅ Dev only — ignored by Vercel
