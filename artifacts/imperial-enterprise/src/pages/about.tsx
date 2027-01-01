@@ -71,6 +71,10 @@ export default function About() {
           text: "Work With Us",
           href: "/contact",
         }}
+        secondaryCTA={{
+          text: "Discover Our Academy",
+          href: "/academy",
+        }}
         overlayOpacity="light"
       />
 
