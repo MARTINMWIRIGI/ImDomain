@@ -17,7 +17,7 @@ export function Footer() {
               />
             </Link>
             <p className="text-gray-400 text-sm leading-relaxed max-w-sm">
-              Dominating the Digital Space — One Brand at a Time. We help Kenyan businesses outpace their competition with world-class digital strategies, web hosting, and domain solutions.
+              Technology · Digital Growth · Innovation. We help businesses strengthen their digital presence and operations through software solutions, websites, SEO, digital transformation and practical technology.
             </p>
             {/* Connected social & contact icons only */}
             <div className="flex gap-3 flex-wrap">
@@ -180,7 +180,7 @@ export function Footer() {
             &copy; 2026 All Rights Reserved
           </p>
           <p className="text-gray-500 text-xs font-bold uppercase tracking-widest whitespace-nowrap">
-            IMPERIAL ENTERPRISE &mdash; POWERING WEBSITES
+            IMPERIAL ENTERPRISE KENYA &mdash; TECHNOLOGY · DIGITAL GROWTH · INNOVATION
           </p>
         </div>
       </div>
