@@ -12,12 +12,12 @@ export default function Home() {
   const organizationSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    "name": "Imperial Enterprise",
+    "name": "Imperial Enterprise Kenya",
     "url": "https://imperialenterprise.co.ke",
-    "logo": "https://imperialenterprise.co.ke/logo.png",
-    "description": "Digital growth systems for businesses. We help SMEs, startups, and brands scale faster through websites, SEO, paid ads, and automation.",
+    "logo": "https://imperialenterprise.co.ke/logo-transparent.png",
+    "description": "Technology, digital transformation, software solutions and online growth services for SMEs, startups and brands in Kenya.",
     "telephone": "+254703823398",
-    "email": "hello@imperialenterprise.co.ke",
+    "email": "info@imperialenterprise.co.ke",
     "areaServed": ["KE", "EA"],
     "address": {
       "@type": "PostalAddress",
@@ -25,8 +25,8 @@ export default function Home() {
       "addressLocality": "Nairobi"
     },
     "sameAs": [
-      "https://twitter.com/imperialent",
-      "https://linkedin.com/company/imperial-enterprise"
+      "https://www.linkedin.com/in/martinmwirigi",
+      "https://techbehemoths.com/company/imperial-enterprise"
     ]
   };
 
