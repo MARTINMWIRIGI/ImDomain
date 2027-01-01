@@ -23,12 +23,12 @@ export default function About() {
     "@context": "https://schema.org",
     "@type": "AboutPage",
     "name": "About Imperial Enterprise",
-    "description": "Imperial Enterprise is Kenya's leading market entry and digital growth consulting firm helping SMEs, startups and brands grow online and expand into East African markets.",
+    "description": "Imperial Enterprise Kenya is a technology and digital growth business helping SMEs, startups and brands strengthen their digital presence and operations.",
     "organization": {
       "@type": "Organization",
       "name": "Imperial Enterprise",
       "url": "https://imperialenterprise.co.ke",
-      "foundingDate": "2019",
+      "foundingDate": "2022",
       "areaServed": ["KE", "EA"],
       "founder": {
         "@type": "Person",
