@@ -52,6 +52,10 @@ export default function Services() {
             text: "Book a Strategy Call",
             href: "/contact",
           }}
+          secondaryCTA={{
+            text: "Explore Academy",
+            href: "/academy",
+          }}
           overlayOpacity="medium"
         />
 
