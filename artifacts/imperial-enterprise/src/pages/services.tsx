@@ -10,10 +10,10 @@ import {
 export default function Services() {
   const servicesSchema = {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
+    "@type": "Organization",
     "name": "Imperial Enterprise",
     "url": "https://imperialenterprise.co.ke",
-    "description": "Strategic growth & digital services for SMEs, startups & brands in Kenya",
+    "description": "Technology, digital transformation and online growth services for SMEs, startups and brands in Kenya",
     "areaServed": "KE",
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
