@@ -62,7 +62,7 @@ export function Navbar() {
         <div className="bg-secondary text-white hidden lg:block">
           <div className="container mx-auto px-6 flex items-center justify-between py-1.5">
             <p className="text-xs text-blue-200 font-medium">
-              Nairobi's Premier Digital Growth Agency — Websites · Hosting · Domains
+              Technology · Digital Growth · Innovation — Kenya & East Africa
             </p>
             <div className="flex items-center gap-6">
               <a href="tel:+254703823398" className="flex items-center gap-1.5 text-xs text-blue-100 hover:text-white transition-colors font-medium">
